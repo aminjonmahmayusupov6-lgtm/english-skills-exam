@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: english-skills-exam
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    autoDeploy: true
